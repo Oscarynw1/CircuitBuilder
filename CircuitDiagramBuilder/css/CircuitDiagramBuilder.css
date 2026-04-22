@@ -1,0 +1,205 @@
+.EngineeringTools\.CircuitDiagramBuilder, .EngineeringTools\.CircuitDiagramBuilder * {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 540px;
+  border: 1px solid #d6dce5;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e9f1;
+  background: linear-gradient(180deg, #fbfdff 0%, #f6f9fc 100%);
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-title {
+  font-weight: 700;
+  color: #113355;
+  min-width: 210px;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-toolbar-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-btn,
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template {
+  border: 1px solid #c8d1de;
+  background: #ffffff;
+  color: #1f2b3d;
+  border-radius: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-btn:hover:not(:disabled),
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template:hover:not(:disabled) {
+  border-color: #2f6fed;
+  box-shadow: 0 2px 8px rgba(47, 111, 237, 0.12);
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-btn.active,
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template.active {
+  background: #2f6fed;
+  border-color: #2f6fed;
+  color: #ffffff;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-btn:disabled,
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-body {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-toolbox {
+  padding: 14px;
+  border-right: 1px solid #e5e9f1;
+  background: #fbfcfe;
+  overflow-y: auto;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-toolbox-heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: #18324f;
+  margin-bottom: 8px;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-toolbox-text {
+  color: #5a687a;
+  font-size: 12px;
+  line-height: 1.45;
+  margin-bottom: 12px;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template-name {
+  font-weight: 600;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-template-caption {
+  font-size: 12px;
+  opacity: 0.78;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-legend {
+  padding-top: 8px;
+  border-top: 1px dashed #d7deea;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-stage-host {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  background: #ffffff;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-stage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  background: #ffffff;
+  cursor: crosshair;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-status {
+  padding: 10px 14px;
+  border-top: 1px solid #e5e9f1;
+  background: #f9fbfd;
+  color: #556274;
+  font-size: 12px;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-wire {
+  stroke: #2f6fed;
+  stroke-width: 3;
+  fill: none;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-wire.preview {
+  stroke-dasharray: 8 6;
+  opacity: 0.85;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-node {
+  cursor: move;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-node.selected .cdb-symbol-fill,
+.EngineeringTools\.CircuitDiagramBuilder .cdb-node.selected .cdb-symbol-line,
+.EngineeringTools\.CircuitDiagramBuilder .cdb-node.selected .cdb-label {
+  filter: drop-shadow(0 0 0.1rem rgba(47, 111, 237, 0.25));
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-symbol-fill {
+  fill: #f6f9ff;
+  stroke: #274769;
+  stroke-width: 2;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-symbol-line {
+  stroke: #274769;
+  stroke-width: 2.5;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-symbol-line.heavy {
+  stroke-width: 5;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-symbol-line.nofill {
+  fill: none;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-label {
+  fill: #173555;
+  font-size: 12px;
+  font-weight: 600;
+  user-select: none;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-connector {
+  fill: #ffffff;
+  stroke: #2f6fed;
+  stroke-width: 2;
+  cursor: crosshair;
+}
+
+.EngineeringTools\.CircuitDiagramBuilder .cdb-connector:hover {
+  fill: #dbe8ff;
+}

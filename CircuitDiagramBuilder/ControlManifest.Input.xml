@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="EngineeringTools"
+           constructor="CircuitDiagramBuilder"
+           version="1.0.0"
+           display-name-key="CircuitDiagramBuilder"
+           description-key="CircuitDiagramBuilder_Desc"
+           control-type="standard">
+    <property name="DiagramJson"
+              display-name-key="DiagramJson_Display"
+              description-key="DiagramJson_Desc"
+              of-type="SingleLine.Text"
+              usage="bound"
+              required="false" />
+    <property name="CanvasWidth"
+              display-name-key="CanvasWidth_Display"
+              description-key="CanvasWidth_Desc"
+              of-type="Whole.None"
+              usage="input"
+              required="false" />
+    <property name="CanvasHeight"
+              display-name-key="CanvasHeight_Display"
+              description-key="CanvasHeight_Desc"
+              of-type="Whole.None"
+              usage="input"
+              required="false" />
+    <property name="ReadOnly"
+              display-name-key="ReadOnly_Display"
+              description-key="ReadOnly_Desc"
+              of-type="TwoOptions"
+              usage="input"
+              required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/CircuitDiagramBuilder.css" order="1" />
+      <resx path="strings/CircuitDiagramBuilder.1033.resx" version="1.0.0" />
+    </resources>
+  </control>
+</manifest>

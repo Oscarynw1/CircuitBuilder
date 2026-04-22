@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CircuitDiagramBuilder" xml:space="preserve"><value>Circuit Diagram Builder</value></data>
+  <data name="CircuitDiagramBuilder_Desc" xml:space="preserve"><value>Interactive SVG-based circuit diagram builder for Power Apps.</value></data>
+  <data name="DiagramJson_Display" xml:space="preserve"><value>Diagram JSON</value></data>
+  <data name="DiagramJson_Desc" xml:space="preserve"><value>Serialized circuit diagram state.</value></data>
+  <data name="CanvasWidth_Display" xml:space="preserve"><value>Canvas Width</value></data>
+  <data name="CanvasWidth_Desc" xml:space="preserve"><value>Canvas width in pixels.</value></data>
+  <data name="CanvasHeight_Display" xml:space="preserve"><value>Canvas Height</value></data>
+  <data name="CanvasHeight_Desc" xml:space="preserve"><value>Canvas height in pixels.</value></data>
+  <data name="ReadOnly_Display" xml:space="preserve"><value>Read Only</value></data>
+  <data name="ReadOnly_Desc" xml:space="preserve"><value>Disable editing when true.</value></data>
+</root>

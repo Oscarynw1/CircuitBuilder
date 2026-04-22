@@ -1,0 +1,16 @@
+{
+  "name": "engineeringtools-circuit-diagram-builder",
+  "version": "1.0.0",
+  "description": "Power Apps PCF control for building electrical circuit diagrams",
+  "scripts": {
+    "build": "pcf-scripts build",
+    "clean": "pcf-scripts clean",
+    "rebuild": "pcf-scripts rebuild",
+    "refreshTypes": "pcf-scripts refreshTypes",
+    "start": "pcf-scripts start"
+  },
+  "devDependencies": {
+    "pcf-scripts": "^1.36.3",
+    "typescript": "^5.5.4"
+  }
+}
